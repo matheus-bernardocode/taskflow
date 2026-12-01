@@ -59,7 +59,7 @@ VALUES
         'Conferir textos e atalhos.',
         'Marina',
         'Desenvolvimento',
-        DATE_ADD (CURDATE (), INTERVAL 2 DAY),
+        '2026/12/02',
         'Média',
         'Em andamento'
     ),
@@ -68,7 +68,7 @@ VALUES
         'Revisar guia.',
         'Rafael',
         'Documentação',
-        DATE_ADD (CURDATE (), INTERVAL 4 DAY),
+        '2026/12/02',
         'Baixa',
         'Pendente'
     ),
@@ -77,7 +77,7 @@ VALUES
         'Testar campos.',
         'Bianca',
         'Qualidade',
-        DATE_ADD (CURDATE (), INTERVAL 1 DAY),
+        '2026/12/02',
         'Alta',
         'Em andamento'
     ),
@@ -86,7 +86,7 @@ VALUES
         'Padronizar categorias.',
         'Lucas',
         'Organização',
-        DATE_ADD (CURDATE (), INTERVAL 5 DAY),
+        '2026/12/02',
         'Baixa',
         'Concluída'
     ),
@@ -95,7 +95,7 @@ VALUES
         'Consolidar atividades.',
         'Ana',
         'Documentação',
-        DATE_ADD (CURDATE (), INTERVAL 3 DAY),
+        '2026/12/02',
         'Alta',
         'Pendente'
     ),
@@ -104,7 +104,7 @@ VALUES
         'Verificar acesso.',
         'Pedro',
         'Suporte',
-        DATE_ADD (CURDATE (), INTERVAL 6 DAY),
+        '2026/12/02',
         'Média',
         'Concluída'
     );
